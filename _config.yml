@@ -28,9 +28,9 @@ description: >- # this means to ignore newlines until "baseurl:"
 baseurl: "" # the subpath of your site, e.g. /blog
 # Production URL (the live GitHub Pages domain). Local `jekyll serve` still works because
 # assets are loaded via `relative_url`; only canonical/feed/absolute URLs use this.
-url: "https://kev187038.github.io"
+url: "https://gabriele-matini.github.io"
 twitter_username: ""
-github_username:  kev187038
+github_username:  gabriele-matini
 linkedin_username: gabriele-matini
 
 # Used by jekyll-seo-tag for JSON-LD `sameAs` (entity consistency across profiles).
@@ -38,7 +38,7 @@ social:
   name: Gabriele Matini
   links:
     - https://www.linkedin.com/in/gabriele-matini/
-    - https://github.com/kev187038
+    - https://github.com/gabriele-matini
 
 # Build settings
 theme: minima

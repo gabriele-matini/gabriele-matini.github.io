@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Gabriele Matini's personal/portfolio website, a static [Jekyll](https://jekyllrb.com/) 4.4 site (theme: `minima`, plugin: `jekyll-feed`) deployed to GitHub Pages at `kev187038.github.io`. Styling is [Tailwind CSS](https://tailwindcss.com/) loaded via CDN and configured inline in `_layouts/base.html`, with a dark/light theme toggle. No backend, no test suite, no build pipeline beyond Jekyll. See `README.md` for the local-run variants and the list of easter eggs.
+Gabriele Matini's personal/portfolio website, a static [Jekyll](https://jekyllrb.com/) 4.4 site (theme: `minima`, plugin: `jekyll-feed`) deployed to GitHub Pages at `gabriele-matini.github.io`. Styling is [Tailwind CSS](https://tailwindcss.com/) loaded via CDN and configured inline in `_layouts/base.html`, with a dark/light theme toggle. No backend, no test suite, no build pipeline beyond Jekyll. See `README.md` for the local-run variants and the list of easter eggs.
 
 ## Commands
 

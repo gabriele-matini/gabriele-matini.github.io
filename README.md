@@ -1,4 +1,4 @@
-# kev187038.github.io
+# gabriele-matini.github.io
 
 Gabriele Matini's personal website, a static [Jekyll](https://jekyllrb.com/) site styled with [Tailwind CSS](https://tailwindcss.com/) (loaded via CDN), with a dark/light theme toggle and a set of interactive easter eggs. Deployed to GitHub Pages.
 

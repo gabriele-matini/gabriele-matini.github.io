@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // GitHub public repo count
-fetch("https://api.github.com/users/kev187038")
+fetch("https://api.github.com/users/gabriele-matini")
   .then((response) => response.json())
   .then((data) => {
     document.getElementById("repo-count").textContent = data.public_repos + 2;
