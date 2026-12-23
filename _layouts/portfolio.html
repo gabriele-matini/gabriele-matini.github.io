@@ -30,6 +30,16 @@ layout: base
 
       <article class="spotlight rounded-[2rem] border border-slate-900/10 bg-white/80 p-8 shadow-xl shadow-slate-900/5 backdrop-blur dark:border-white/10 dark:bg-slate-900/70 dark:shadow-black/20">
         <div class="flex items-center gap-4">
+          <img src="{{ '/assets/icons/tkart-logo.png' | relative_url }}" alt="TKART logo" class="h-12 w-12 rounded-2xl object-cover ring-1 ring-slate-900/10 dark:ring-white/10">
+          <h3 class="text-xl font-semibold text-slate-950 dark:text-white">
+            <a href="https://www.tkart.it/it/magazine" target="_blank" rel="noopener noreferrer" class="transition hover:text-brand-600 dark:hover:text-brand-300">TKART Magazine</a>
+          </h3>
+        </div>
+        <p class="mt-4 text-sm leading-7 text-slate-600 dark:text-slate-300">Rebuilt <strong class="font-semibold text-slate-900 dark:text-white">MAG3</strong>, the related-articles recommender of the karting magazine <strong class="font-semibold text-slate-900 dark:text-white">TKART</strong>, taking it from around <strong class="font-semibold text-slate-900 dark:text-white">50%</strong> to around <strong class="font-semibold text-slate-900 dark:text-white">90%</strong> accuracy on the editors' own votes. Replaced matching on generated tags with retrieval on the full text of more than 1,000 articles, combined with topic and category signals, then tuned it round after round on the editorial team's feedback, encoding their rules (kart class, transmission, stories versus technical pieces) into the ranking. Delivered as a prototype on their own stack, <strong class="font-semibold text-slate-900 dark:text-white">PHP/Symfony</strong> and <strong class="font-semibold text-slate-900 dark:text-white">Postgres with pgvector</strong>, with an A/B view against the old system so the team could port it piece by piece.</p>
+      </article>
+
+      <article class="spotlight rounded-[2rem] border border-slate-900/10 bg-white/80 p-8 shadow-xl shadow-slate-900/5 backdrop-blur dark:border-white/10 dark:bg-slate-900/70 dark:shadow-black/20">
+        <div class="flex items-center gap-4">
           <img src="{{ '/assets/icons/sbam-logo.png' | relative_url }}" alt="SBAM.ai logo" class="h-12 w-12 rounded-2xl object-cover ring-1 ring-slate-900/10 dark:ring-white/10">
           <div>
             <h3 class="text-xl font-semibold text-slate-950 dark:text-white">
